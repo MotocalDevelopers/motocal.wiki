@@ -8,6 +8,9 @@ forkを行いPull Requestsを送信することで、運用者以外の方も運
 Herokuのアカウントを作り、 トップページのDeploy to Herokuボタンを押すと簡単に元カレ計算機を動かせます。  
 [heroku 初級編 - GitHub から deploy してみよう - - Qiita](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)
 
+スキル効果量 → 上部から情報表示で確認  
+エラー → F12のConsoleタブから原因特定
+
 ## 要望、不具合、疑問点
 [Googleフォーム](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2)に頂くか、当GitHubのIssuesにお気軽にどうぞ。
 
