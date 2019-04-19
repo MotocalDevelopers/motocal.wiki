@@ -61,9 +61,9 @@ motocal
 │      check_chara_sex.py
 │      download_image.py
 │      
-├─src
+├─src *ソース*
 │      advertisement.js
-│      armlist.js
+│      armlist.js *武器タブ*
 │      chara.js
 │      chart.js
 │      content.js
@@ -71,13 +71,13 @@ motocal
 │      global_logic.js
 │      global_logic.test.js
 │      gridp.js
-│      howto.js
-│      notice.js
-│      profile.js
+│      howto.js *使い方(使い方、二手三手スキル混みの最適編成計算について、ダメージシミュレータについて、背水渾身グラフ)*
+│      notice.js *保存タブ(更新履歴、参考文献)*
+│      profile.js **
 │      result.js
 │      secret_consts.js
 │      simulator.js
-│      summon.js
+│      summon.js *召喚石タブ*
 │      template.js
 │      translate.js
 │      
