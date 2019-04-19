@@ -1,2 +1,15 @@
-# 計算機お問い合わせリスト
+# 元カレ計算機
+言語：JavaScript
+
+## コードの更新
+forkを行いPull Requestsを送信することで、運用者以外の方も運用リポジトリに対してコードの更新を行うことができます。
+
+### 動作テスト
+Herokuのアカウントを作り、 トップページのDeploy to Herokuボタンを押すと簡単に元カレ計算機を動かせます。  
+[heroku 初級編 - GitHub から deploy してみよう - - Qiita](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)
+
+## 要望、不具合、疑問点
+[Googleフォーム](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2)に頂くか、当GitHubのIssuesにお気軽にどうぞ。
+
+## 計算機お問い合わせリスト
 https://docs.google.com/spreadsheets/d/1zH5OKPLSbFiNhXOjy1GNgqjjHMvDOEwu2Ani1v54nxE/edit#gid=2011749702
