@@ -1,5 +1,5 @@
 # 元カレ計算機
-言語：JavaScript
+言語：JavaScript (スプリクトはPython)
 
 ## コードの更新
 forkを行いPull Requestsを送信することで、運用者以外の方も運用リポジトリに対してコードの更新を行うことができます。
