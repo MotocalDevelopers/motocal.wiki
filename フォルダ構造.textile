@@ -7,7 +7,6 @@ motocal
 │  app.json
 │  armData.json
 │  charaData.json
-│  debug.log
 │  default.conf.tmpl
 │  docker-compose.yml
 │  Dockerfile
@@ -26,7 +25,6 @@ motocal
 │  
 ├─charaimgs
 │      .gitignore
-│      imageURLlist.txt
 │      
 ├─css
 │      smartphone.css
@@ -37,7 +35,6 @@ motocal
 │      
 ├─imgs
 │      .gitignore
-│      imageURLlist.txt
 │      
 ├─otherImages
 │      chara_howto.png
@@ -62,11 +59,9 @@ motocal
 │      arm_data_converter.py
 │      chara_data_converter.py
 │      check_chara_sex.py
-│      download_armimages_from_wiki.sh
-│      download_charaimages_from_wiki.sh
 │      download_image.py
 │      
-├─src *ソース*
+├─src
 │      advertisement.js
 │      armlist.js
 │      chara.js
@@ -86,14 +81,13 @@ motocal
 │      template.js
 │      translate.js
 │      
-└─txt_source *各データを生成する為の元ファイル(グラブルwikiからコピペ)*
-        arm-translation.json *キャラ翻訳用の定義*
-        armData-sr.txt *武器(SR)*
-        armData-ssr.txt *武器(SSR)*
-        armImageGameURLList.txt
-        armImageWikiURLList.txt
-        chara-translation.json
-        charaData.txt *キャラ*
-        charaImageGameURLList.txt
-        charaImageWikiURLList.txt
-        weapon-translation.json *武器翻訳用の定義*
+└─txt_source *各データを取得する為の元ファイル*
+        arm-translation.json *武器翻訳用の定義*
+        armData-sr.txt *武器(SR) (グラブルwikiからコピペ)*
+        armData-ssr.txt *武器(SSR) (グラブルwikiからコピペ)*
+        armImageGameURLList.txt *武器画像DL用リスト(ゲームから)*
+        armImageWikiURLList.txt *武器画像DL用リスト(wikiから)*
+        chara-translation.json *キャラ翻訳用の定義*
+        charaData.txt *キャラ (グラブルwikiからコピペ)*
+        charaImageGameURLList.txt *キャラ画像DL用リスト(ゲームから)*
+        charaImageWikiURLList.txt *キャラ画像DL用リスト(wikiから)*
