@@ -5,8 +5,8 @@ motocal
 │  .gitignore
 │  .travis.yml
 │  app.json
-│  armData.json
-│  charaData.json
+│  armData.json *生成された武器データ(触らない)*
+│  charaData.json *生成されたキャラデータ(触らない)*
 │  default.conf.tmpl
 │  docker-compose.yml
 │  Dockerfile
@@ -27,8 +27,8 @@ motocal
 │      .gitignore
 │      
 ├─css
-│      smartphone.css
-│      style.css
+│      smartphone.css *スマホ表示用CSS*
+│      style.css 
 │      
 ├─dist
 │      .gitkeep
@@ -36,7 +36,7 @@ motocal
 ├─imgs
 │      .gitignore
 │      
-├─otherImages
+├─otherImages *使い方に使う画像*
 │      chara_howto.png
 │      cycleDamage.png
 │      hpChartTutorial1.png
@@ -44,7 +44,7 @@ motocal
 │      hpChartTutorial3.png
 │      hpChartTutorial4.png
 │      hpChartTutotial1.png
-│      imgError.png
+│      imgError.png *画像が読み込めない時用*
 │      prof_howto.png
 │      soukaigi.png
 │      summon_howto.png
@@ -55,39 +55,39 @@ motocal
 │      favicon.ico
 │      index.html
 │      
-├─scripts
-│      arm_data_converter.py
-│      chara_data_converter.py
-│      check_chara_sex.py
-│      download_image.py
+├─scripts *txt_sourceから生成するためのスプリクト*
+│      arm_data_converter.py *武器*
+│      chara_data_converter.py *キャラ*
+│      check_chara_sex.py *キャラの性別確認*
+│      download_image.py *画像*
 │      
 ├─src *ソース*
-│      advertisement.js
+│      advertisement.js *広告*
 │      armlist.js *武器タブ*
-│      chara.js
-│      chart.js
-│      content.js
-│      global_const.js
-│      global_logic.js
+│      chara.js *キャラタブ*
+│      chart.js *編成*
+│      content.js *全体*
+│      global_const.js *スキルとかジョブの設定*
+│      global_logic.js *演算部分*
 │      global_logic.test.js
 │      gridp.js
 │      howto.js *使い方(使い方、二手三手スキル混みの最適編成計算について、ダメージシミュレータについて、背水渾身グラフ)*
 │      notice.js *保存タブ(更新履歴、参考文献)*
-│      profile.js **
-│      result.js
+│      profile.js *ジータタブ*
+│      result.js *結果(編成表示)*
 │      secret_consts.js
-│      simulator.js
+│      simulator.js *ダメージシミュレータ*
 │      summon.js *召喚石タブ*
-│      template.js
-│      translate.js
+│      template.js *武器とキャラのテンプレート画面*
+│      translate.js *表記名変更/翻訳*
 │      
 └─txt_source *各データを取得する為の元ファイル*
         arm-translation.json *武器翻訳用の定義*
-        armData-sr.txt *武器(SR) (グラブルwikiからコピペ)*
-        armData-ssr.txt *武器(SSR) (グラブルwikiからコピペ)*
-        armImageGameURLList.txt *武器画像DL用リスト(ゲームから)*
-        armImageWikiURLList.txt *武器画像DL用リスト(wikiから)*
+        armData-sr.txt *武器(SR)詳細 (wiki)*
+        armData-ssr.txt *武器(SSR)詳細 (wiki)*
+        armImageGameURLList.txt *武器画像DL用リスト(ゲーム)*
+        armImageWikiURLList.txt *武器画像DL用リスト(wiki)*
         chara-translation.json *キャラ翻訳用の定義*
-        charaData.txt *キャラ (グラブルwikiからコピペ)*
-        charaImageGameURLList.txt *キャラ画像DL用リスト(ゲームから)*
-        charaImageWikiURLList.txt *キャラ画像DL用リスト(wikiから)*
+        charaData.txt *キャラ詳細 (wiki)*
+        charaImageGameURLList.txt *キャラ画像DL用リスト(ゲーム)*
+        charaImageWikiURLList.txt *キャラ画像DL用リスト(wiki)*
