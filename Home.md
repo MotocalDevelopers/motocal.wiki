@@ -12,7 +12,7 @@ Herokuのアカウントを作り、 トップページのDeploy to Herokuボタ
 エラー → F12のConsoleタブから原因特定
 
 ## 要望、不具合、疑問点
-[Googleフォーム](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2)に頂くか、当GitHubのIssuesにお気軽にどうぞ。
+[Googleフォーム](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2)もしくは、当GitHubのIssuesにお気軽にどうぞ。
 
 ## 計算機お問い合わせリスト
 https://docs.google.com/spreadsheets/d/1zH5OKPLSbFiNhXOjy1GNgqjjHMvDOEwu2Ani1v54nxE/edit#gid=2011749702
