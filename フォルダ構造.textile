@@ -65,7 +65,7 @@ motocal
 │      advertisement.js *広告*
 │      armlist.js *武器タブ*
 │      chara.js *キャラタブ*
-│      chart.js *編成*
+│      chart.js *CSVダウンロード/クリップボードコピー機能、ダメージシミュレータ*
 │      content.js *全体*
 │      global_const.js *スキルとかジョブの設定*
 │      global_logic.js *演算部分*
