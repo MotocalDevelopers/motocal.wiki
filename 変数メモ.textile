@@ -1,0 +1,5 @@
+armTypes 武器の種類
+jobTypes キャラのタイプ(攻撃とかバランスとか)
+keyTypes 攻撃の種類
+skilltypes スキルの種類
+filterElementTypes 属性
