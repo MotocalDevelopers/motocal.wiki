@@ -17,8 +17,11 @@ Herokuのアカウントを作り、 トップページのDeploy to Herokuボタ
 ## 計算機お問い合わせリスト
 https://docs.google.com/spreadsheets/d/1zH5OKPLSbFiNhXOjy1GNgqjjHMvDOEwu2Ani1v54nxE/edit#gid=2011749702
 
-## 日本語コメントアウト  
+## 日本語コメントアウト
 https://github.com/MotocalDevelopers/motocal/tree/production/src
+
+## motocalソース概要
+https://github.com/ymkn/motocal/wiki/motocal%E3%82%BD%E3%83%BC%E3%82%B9%E6%A6%82%E8%A6%81
 
 ## このwikiについて
 更新自由です。間違っている箇所などあればどんどん修正して下さい。
