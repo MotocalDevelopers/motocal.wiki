@@ -13,6 +13,7 @@ https://github.com/MotocalDevelopers/motocal/pull/179
 
 スキル効果量確認 → 上部から情報表示  
 エラー → F12のConsoleタブから原因特定
+データ移行で他の計算機にある編成を試したい時は既存のデータが消えないようにChromeのシークレットウィンドウを使うといい
 
 ## 要望、不具合、疑問点
 [Googleフォーム](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2)もしくは、当GitHubのIssuesにお気軽にどうぞ。
