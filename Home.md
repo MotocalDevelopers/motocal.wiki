@@ -5,15 +5,15 @@
 forkを行いPull Requestsを送信することで、運用者以外の方も運用リポジトリに対してコードの更新を行うことができます。
 
 ### 動作テスト
-Herokuのアカウントを作り、 トップページのDeploy to Herokuボタンを押すと簡単に元カレ計算機を動かせます。  
+・Herokuのアカウントを作り、 トップページのDeploy to Herokuボタンを押すと簡単に元カレ計算機を動かせます。  
 [heroku 初級編 - GitHub から deploy してみよう - - Qiita](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)
 
-ブラウザ上で使える Cloud IDE、「CodeSandbox」  
+・ブラウザ上で使える Cloud IDE、「CodeSandbox」  
 https://github.com/MotocalDevelopers/motocal/pull/179
 
-スキル効果量確認 → 上部から情報表示  
-エラー → F12のConsoleタブから原因特定
-データ移行で他の計算機にある編成を試したい時は既存のデータが消えないようにChromeのシークレットウィンドウを使うといい
+・スキル効果量確認 → 上部から情報表示  
+・エラー → F12のConsoleタブから原因特定  
+・データ移行で他の計算機にある編成を試したい時は既存のデータが消えないようにChromeのシークレットウィンドウを使うといい
 
 ## 要望、不具合、疑問点
 [Googleフォーム](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2)もしくは、当GitHubのIssuesにお気軽にどうぞ。
