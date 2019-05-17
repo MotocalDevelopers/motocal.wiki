@@ -29,3 +29,6 @@ https://github.com/ymkn/motocal/wiki/motocal%E3%82%BD%E3%83%BC%E3%82%B9%E6%A6%82
 
 ## このwikiについて
 更新自由です。間違っている箇所などあればどんどん修正して下さい。
+
+## 開発/運用 DISCORD
+https://discord.gg/ASdMYzh
