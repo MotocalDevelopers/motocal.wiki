@@ -6,6 +6,7 @@ Fork → commit → Creating a pull request
 
 ### Operation test
 - deploy (Heroku)  
+[GitHub Integration (Heroku GitHub Deploys)](https://devcenter.heroku.com/articles/github-integration)  
 [heroku 初級編 - GitHub から deploy してみよう - - Qiita](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)
 
 - deploy (Cloud IDE "CodeSandbox")  
