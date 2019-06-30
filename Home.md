@@ -1,5 +1,5 @@
 # Granblue Fantasy ATK Calculator
-languages：React.js (JavaScript), script:Python
+languages: React.js (JavaScript), script: Python
 
 ## Code update
 Fork → commit → Creating a pull request
@@ -18,6 +18,17 @@ https://github.com/MotocalDevelopers/motocal/pull/179
 F12 → Console tab
 
 - If you want to use Save Data Import with motocal without erasing existing data, use Chrome's incognito mode.
+
+### File Descriptions
+#### src /
+- global_logic.js : Do most of the calculations.
+- global_const.js : Define various effect sizes.
+#### txt_source /
+- armData-ssr.txt : A copy of weapon data from a Japanese wiki.
+- charaData.txt : A copy of charactor data from a Japanese wiki.
+#### scripts /
+- arm_data_converter.py : Generate weapon data based on txt_source. 
+- chara_data_converter.py : Generate charactor data based on txt_source. 
 
 ## Bug Report/Request
 [Google Form](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2) or GitHub Issues
