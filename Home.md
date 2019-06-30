@@ -1,5 +1,5 @@
 # Granblue Fantasy ATK Calculator
-languages：JavaScript (script:Python)
+languages：React.js (JavaScript), script:Python
 
 ## Code update
 Fork → commit → Creating a pull request
