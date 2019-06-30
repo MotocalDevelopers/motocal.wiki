@@ -1,4 +1,4 @@
-# Granblue Fantasy ATK Calculator
+# motocal / Granblue Fantasy ATK Calculator
 languages: React.js (JavaScript), script: Python
 
 ## Code update
@@ -31,7 +31,7 @@ F12 → Console tab
 - arm_data_converter.py : Generate weapon data based on txt_source. 
 - chara_data_converter.py : Generate charactor data based on txt_source. 
 
-## Bug Report/Request
+## Bug Report / Request
 [Google Form](https://goo.gl/forms/z1Z8ThAOJxZLAUxc2) or GitHub Issues
 
 ## Google Form Answer
