@@ -20,6 +20,10 @@ F12 → Console tab
 
 - If you want to use Save Data Import with motocal without erasing existing data, use Chrome's incognito mode.
 
+### Repository Notification
+You can receive notifications via browser or email by registering for Watch.  
+https://help.github.com/en/articles/about-notifications
+
 ### File Descriptions
 #### src /
 - global_logic.js : Do most of the calculations.
