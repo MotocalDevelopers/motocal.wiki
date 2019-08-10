@@ -28,11 +28,16 @@ https://help.github.com/en/articles/about-notifications
 #### src /
 - global_logic.js : Do most of the calculations.
 - global_const.js : Define various effect sizes.
+- result.js : calculation result.
+- chart.js : Enmity Graph.
+- simulator.js : Damage Simulator.
 - profile.js : Player tab.
 - summon.js : Summon tab.
 - chara.js : Chara tab.
 - armlist.js : Weapon tab.
 - notice.js : Save tab.
+- content.js : 
+- translate.js : Define Multilingual words.
 #### txt_source /
 - armData-ssr.txt : A copy of weapon data from a Japanese wiki.
 - charaData.txt : A copy of charactor data from a Japanese wiki.
