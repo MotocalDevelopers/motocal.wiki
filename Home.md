@@ -1,5 +1,5 @@
 # motocal / Granblue Fantasy ATK Calculator
-languages: React.js (JavaScript), script: Python
+languages: React.js (JavaScript), Python(script)
 
 ## Code update
 Fork → commit → Creating a pull request
@@ -31,7 +31,7 @@ https://help.github.com/en/articles/about-notifications
     - support_filter.js : 
 - global_const.js : Define various effect sizes.
 - content.js : 
-    - result.js : calculated results.
+    - result.js : Calculated results.
         - chart.js : Enmity Graph.
         - simulator.js : Damage Simulator.
     - profile.js : Player tab.
