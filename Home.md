@@ -27,8 +27,10 @@ https://help.github.com/en/articles/about-notifications
 ### File Descriptions
 #### src /
 - global_logic.js : Do most of the calculations.
+    - supplemental.js : Calculate Supplemental damage.
+    - support_filter.js : 
 - global_const.js : Define various effect sizes.
-- result.js : calculation result.
+- result.js : Calculation result.
 - chart.js : Enmity Graph.
 - simulator.js : Damage Simulator.
 - profile.js : Player tab.
@@ -37,10 +39,12 @@ https://help.github.com/en/articles/about-notifications
 - armlist.js : Weapon tab.
 - notice.js : Save tab.
 - content.js : 
-- translate.js : Define Multilingual words.
+- translate.js : Define multilingual words.
 #### txt_source /
-- armData-ssr.txt : A copy of weapon data from a Japanese wiki.
 - charaData.txt : A copy of charactor data from a Japanese wiki.
+- armData-xxx.txt : A copy of weapon data from a Japanese wiki.
+- chara-translation.json : English name of the characters.
+- arm-translation.json : English name of the weapons.
 #### scripts /
 - arm_data_converter.py : Generate weapon data based on txt_source. 
 - chara_data_converter.py : Generate charactor data based on txt_source. 
