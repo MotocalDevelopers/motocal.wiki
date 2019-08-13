@@ -30,15 +30,15 @@ https://help.github.com/en/articles/about-notifications
     - supplemental.js : Calculate Supplemental damage.
     - support_filter.js : 
 - global_const.js : Define various effect sizes.
-- result.js : Calculation result.
-- chart.js : Enmity Graph.
-- simulator.js : Damage Simulator.
-- profile.js : Player tab.
-- summon.js : Summon tab.
-- chara.js : Chara tab.
-- armlist.js : Weapon tab.
-- notice.js : Save tab.
 - content.js : 
+    - result.js : Calculation result.
+        - chart.js : Enmity Graph.
+        - simulator.js : Damage Simulator.
+    - profile.js : Player tab.
+    - summon.js : Summon tab.
+    - chara.js : Chara tab.
+    - armlist.js : Weapon tab.
+    - notice.js : Save tab.
 - translate.js : Define multilingual words.
 #### txt_source /
 - charaData.txt : A copy of charactor data from a Japanese wiki.
