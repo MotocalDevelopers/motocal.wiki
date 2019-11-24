@@ -1,6 +1,10 @@
 ## 
 Do not edit armData.json and charaData.json as they are generated via script(.py).
 
+## Uncap charactor
+[
+commit-example](https://github.com/MotocalDevelopers/motocal/pull/366/files)
+
 ## Change charactor DA/TA rate
 [
 commit-example](https://github.com/MotocalDevelopers/motocal/pull/132/commits/0380c656106827e920e766ccdee183ccd47d24e3#diff-ce6354acdc1419f341a7a0251990c459)  
