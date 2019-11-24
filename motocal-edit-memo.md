@@ -5,7 +5,7 @@ Do not edit armData.json and charaData.json as they are generated via script(.py
 [
 commit-example](https://github.com/MotocalDevelopers/motocal/pull/132/commits/0380c656106827e920e766ccdee183ccd47d24e3#diff-ce6354acdc1419f341a7a0251990c459)  
 Edit and run chara_data_converter.py.
-If chara always DA/TA, you write 1000%. (To be unaffected debuff.)
+If chara always DA/TA, you write 1000%. (To be unaffected by debuff.)
 
 ## Change weapon status
 1. Edit armData-XX.txt. [
