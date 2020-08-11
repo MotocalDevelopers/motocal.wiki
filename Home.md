@@ -27,7 +27,7 @@ Bookmarklet (by kei): `javascript:location.href="https://gitpod.io/#"+location.h
 - On error  
 F12 → Console tab
 
-- If you want to use Save Data Import with motocal without erasing existing data, use Chrome's incognito mode.
+- Save data is stored on local storage. If you want to handle multiple environments, use Chrome's "incognito mode".
 
 ## File Description
 ### src /
