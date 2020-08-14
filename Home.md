@@ -6,7 +6,7 @@ Most of this program was written by hoshimi.
 Fork → Commit → Creating a pull request  
 https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests
 
-## Sites that can deploy
+## Web services that can deploy in connecting with GitHub repositorys
 - PaaS "**Heroku**"  
 [GitHub Integration (Heroku GitHub Deploys)](https://devcenter.heroku.com/articles/github-integration)  
 [heroku 初級編 - GitHub から deploy してみよう - - Qiita](https://qiita.com/sho7650/items/ebd87c5dc2c4c7abb8f0)
