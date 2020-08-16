@@ -1,1 +1,0 @@
-- charaUniqueDamageUP : Use shiva support ability etc. Unlike normal damage up, element is not relevant.
