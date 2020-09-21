@@ -65,8 +65,9 @@ You can receive notifications via browser or email by registering for "Watch".
 https://help.github.com/en/articles/about-notifications
 
 ## Links
-- [Motocal Discord (Development / Operation)](https://discord.gg/ASdMYzh)
-- [コメントが日本語の頃のmotocal](https://github.com/MotocalDevelopers/motocal/tree/production/src)
+- [Motocal Development Blog (Archive) by hoshimi](https://web.archive.org/web/20180815230445/http://dev-hsimyu.hatenablog.com/archive)
+- [Development / Operation Motocal Discord](https://discord.gg/ASdMYzh)
+- [以前のmotocalソース(コメント日本語ver)](https://github.com/MotocalDevelopers/motocal/tree/production/src)
 - [motocalソース概要 by ymkn](https://github.com/ymkn/motocal/wiki/motocal%E3%82%BD%E3%83%BC%E3%82%B9%E6%A6%82%E8%A6%81)
 
 ## About this wiki
