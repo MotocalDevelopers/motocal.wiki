@@ -1,6 +1,9 @@
 ## Markdown記法
 - [Markdown記法一覧](https://qiita.com/oreo/items/82183bfbaac69971917f)  
 
+## グラブル計算式系
+- [システム仕様関連 - グランブルーファンタジー(グラブル)攻略wiki](https://gbf-wiki.com/index.php?%A5%B7%A5%B9%A5%C6%A5%E0%BB%C5%CD%CD%B4%D8%CF%A2)
+
 ## グラブル検証系
 個人サイトよりTwitterに検証結果を書く方が主流のようなので、検証勢のみのリストを作成しリスト内検索をすると良さげです。  
 ``検索ワード list:userID/listname`` (listnameは英語のみ対応？)
