@@ -1,5 +1,5 @@
 ## Markdown記法
-- [Markdown記法一覧](https://qiita.com/oreo/items/82183bfbaac69971917f)  
+- [Mastering Markdown · GitHub Guides](https://guides.github.com/features/mastering-markdown/)  
 
 ## グラブル計算式系
 - [システム仕様関連 - グランブルーファンタジー(グラブル)攻略wiki](https://gbf-wiki.com/index.php?%A5%B7%A5%B9%A5%C6%A5%E0%BB%C5%CD%CD%B4%D8%CF%A2)
